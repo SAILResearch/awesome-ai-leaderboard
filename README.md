@@ -741,6 +741,7 @@ Also, a leaderboard should be included if only:
 | [LLM Roleplay Leaderboard](https://huggingface.co/spaces/hackathonM/Roleplay_leaderboard) | LLM Roleplay Leaderboard evaluates human and AI performance in a social werewolf game for NPC development. |
 | [LMGame Bench](https://huggingface.co/spaces/lmgame/lmgame_bench) | LMGame Bench is a benchmark for evaluating large language models' performance on game-playing tasks and strategic reasoning abilities. |
 | [VideoGameQA-Bench](https://asgaardlab.github.io/videogameqa-bench) | VideoGameQA-Bench is a comprehensive benchmark designed to evaluate how well VLMs can perform various quality assurance (QA) tasks in video games, such as detecting glitches, comparing visual changes, and generating bug reports. |
+| [Word Spies Arena](https://wordspies.com/arena) | Word Spies Arena is a leaderboard that rates LLMs by playing a team word-association game against each other, with every clue graded and every replay public. |
 
 ### Multimodal
 
