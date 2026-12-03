@@ -647,6 +647,7 @@ Also, a leaderboard should be included if only:
 | [LLM Leaderboard for CRM](https://huggingface.co/spaces/Salesforce/crm_llm_leaderboard) | CRM LLM Leaderboard is a platform to evaluate the efficacy of LLMs for business applications. |
 | [LLM Use Case Leaderboard](https://llmleaderboard.goml.io) | LLM Use Case Leaderboard tracks and evaluates LLMs in business usecases. |
 | [Live Trade Bench](https://trade-bench.live) | Live Trade Bench is a live-market platform designed to benchmark and evaluate the real-world trading performance of various agents using real-time market data. |
+| [MerchantBench](https://air.1688.com/kapp/next1688/merchantbench/) | MerchantBench evaluates whether LLM agents can run an e-commerce store for 365 simulated days, managing product sourcing, listings, prices, and cash flow. The leaderboard reports final net assets. |
 | [Open Financial LLM Leaderboard](https://huggingface.co/spaces/TheFinAI/Open-Financial-LLM-Leaderboard) | Open Financial LLM Leaderboard aims to evaluate and compare the performance of financial LLMs. |
 | [ProLLM Benchmarks](https://prollm.toqan.ai/leaderboard) | ProLLM Benchmarks is a practical and reliable LLM benchmark designed for real-world business use cases across multiple industries and programming languages. |
 | [SMB Bench](https://oroagents.com/benchmarks/smb-bench) | SMB Bench is a benchmark to evaluate AI agents on running the buying desk of a simulated produce wholesaler for a 90-day quarter, scored on profit against a fixed buying rule. |
