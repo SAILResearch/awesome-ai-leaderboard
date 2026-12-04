@@ -125,6 +125,7 @@ Also, a leaderboard should be included if only:
 | [Benchmark Heaven](https://benchmarkheaven.com) | Benchmark Heaven aggregates data from multiple authoritative AI evaluation sources, including Artificial Analysis, Epoch AI, OpenRouter, and DesignArena, to help developers and enterprises choose the best models for their specific needs. |
 | [CompassRank](https://rank.opencompass.org.cn) | CompassRank is a platform to offer a comprehensive, objective, and neutral evaluation reference of foundation models for the industry and research. |
 | [EvoClaw](https://evo-claw.com/#leaderboard) | EvoClaw is a leaderboard for evaluating and ranking AI agents across benchmark tasks. |
+| [Expert Data for AI: Models and benchmarks](https://expertdataforai.com/models-and-benchmarks/) | Expert Data for AI: Models and benchmarks is a sourced record of what AI model releases and benchmarks state in their own documents about the people behind their human data: how many took part, what they were paid, and which company found them, with CSV and JSON downloads. |
 | [FlagEval](https://flageval.baai.ac.cn/#/leaderboard) | FlagEval is a comprehensive platform for evaluating foundation models. |
 | [Generative AI Leaderboards](https://accubits.com/generative-ai-models-leaderboard) | Generative AI Leaderboard ranks the top-performing generative AI models based on various metrics. |
 | [Holistic Agent Leaderboard](https://hal.cs.princeton.edu/#leaderboards) | HAL is a standardized, cost-aware, and third-party leaderboard for evaluating agents. |
