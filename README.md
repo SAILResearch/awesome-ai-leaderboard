@@ -146,7 +146,7 @@ Also, a leaderboard should be included if only:
 | [SEAL Showdown](https://scale.com/showdown) | SEAL Showdown ranks AI models based on how they perform in real-world use. Votes are blind, optional, and organic, so rankings reflect authentic preferences. |
 | [SkillsBench](https://www.skillsbench.ai/leaderboard) | SkillsBench is a leaderboard for evaluating and comparing the skills and capabilities of AI models. |
 | [SuperCLUE](https://www.superclueai.com) | SuperCLUE is a series of benchmarks for evaluating Chinese foundation models. |
-| [TGK AI Model Tests](https://theseguysknow.io/ai-model-benchmark/) | TGK AI Model Tests are independent tests of language models on reasoning, coding, writing and fabricated answers, with cost per correct answer and the raw results published on Hugging Face. |
+| [TGK AI Model Tests](https://theseguysknow.io/ai-model-benchmark/) | TGK AI Model Tests are independent tests of language models on reasoning, coding, writing and fabricated answers, with cost per correct answer for each model. |
 | [The Aggregate](https://theaggregate.ai) | The Aggregate combines public benchmark leaderboards into one daily LLM ranking using a robust IRT model on an Elo scale with standard errors, and links every score to its source. |
 | [Vals AI](https://www.vals.ai) | Val AI builds custom, industry-specific benchmarks using private datasets to provide unbiased third-party evaluations of LLM performance. |
 | [Vellum LLM Leaderboard](https://www.vellum.ai/llm-leaderboard) | Vellum LLM Leaderboard shows a comparison of capabilities, price and context window for leading commercial and open-source LLMs. |
