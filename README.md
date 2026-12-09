@@ -804,6 +804,7 @@ Also, a leaderboard should be included if only:
 | Name | Description |
 | ---- | ----------- |
 | [ATOM Relative Adoption Metric](https://atomproject.ai/relative-adoption-metric) | ATOM Relative Adoption Metric tracks and evaluates the relative adoption and usage of AI models. |
+| [AI Ranking](https://airanking.cc/) | Weekly leaderboard that converts public API call volumes into list-price-weighted USD estimates of model and app adoption, with a fully documented methodology and a key-free read-only JSON API. |
 | [Devtoolwatch Board](https://index.devtoolwatch.com/) | Devtoolwatch Board tracks 500+ AI developer tools and ranks them weekly by usage: new GitHub stars and npm/PyPI download growth, with a CSV and the source behind every number. |
 
 ## Company Ranking
