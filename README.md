@@ -496,6 +496,7 @@ Also, a leaderboard should be included if only:
 | [ImageBench](https://imagebench.ai) | ImageBench is a benchmark and comparison site for text-to-image models, with side-by-side outputs, prompt pass rates, and methodology pages. |
 | [InfiMM-Eval](https://infimm.github.io/InfiMM-Eval) | InfiMM-Eval is a benchmark to evaluate the open-ended VQA capabilities of MLLMs. |
 | [LRVSF Leaderboard](https://huggingface.co/spaces/Slep/LRVSF-Leaderboard) | LRVSF Leaderboard is a platform to evaluate LLMs regarding image similarity search in fashion. |
+| [Lumenfall Arena](https://lumenfall.ai/arena) | Lumenfall Arena is a public arena that ranks image, video, and upscaling models based on blind head-to-head votes by people, shown as Elo-style ratings. |
 | [LVLM Leaderboard](https://github.com/OpenGVLab/Multi-Modality-Arena?tab=readme-ov-file#lvlm-leaderboard) | LVLM Leaderboard is a platform to evaluate the visual reasoning capabilities of MLLMs. |
 | [M3CoT](https://lightchen233.github.io/m3cot.github.io/leaderboard.html) | M3CoT is a benchmark for multi-domain multi-step multi-modal chain-of-thought of MLLMs. |
 | [MageBench](https://huggingface.co/spaces/microsoft/MageBench-Leaderboard) | MageBench is a benchmark to evaluate multimodal large language models. |
