@@ -714,6 +714,7 @@ Also, a leaderboard should be included if only:
 | ---- | ----------- |
 | [Awesome-WAM](https://openmoss.ai/Awesome-WAM/leaderboard/) | Awesome-WAM is a benchmark tracker for embodied world action models, with leaderboard data sourced from AllenAI VLA Evaluation Harness. |
 | [Butter-Bench](https://andonlabs.com/evals/butter-bench) | Butter-Bench is a benchmark to evaluate LLM-controlled robots for practical intelligence in household delivery tasks. |
+| [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-index/) | DTS Robotics Safety Index is a benchmark to evaluate publicly released walking policies for humanoid robots under added physical disturbances in simulation, ranking each by the share of 900 runs it passes. |
 | [Embodied Arena](https://www.embodied-arena.com) | Embodied Arena is a benchmark leaderboard for evaluating embodied AI agents on interactive tasks. |
 | [RoboArena](https://robo-arena.github.io/leaderboard) | RoboArena is a leaderboard for evaluating embodied AI and robotics models. |
 | [RoboCasa](https://robocasa.ai/leaderboard.html) | RoboCasa is a benchmark leaderboard for evaluating embodied AI agents on household manipulation tasks. |
