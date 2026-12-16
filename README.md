@@ -741,6 +741,7 @@ Also, a leaderboard should be included if only:
 | [GlitchBench](https://huggingface.co/spaces/glitchbench/Leaderboard) | GlitchBench is a benchmark to evaluate the reasoning capabilities of MLLMs in the context of detecting video game glitches. |
 | [GTBench](https://huggingface.co/spaces/GTBench/GTBench) | GTBench is a benchmark to evaluate and rank LLMs' reasoning abilities in competitive environments through game-theoretic tasks, e.g., board and card games. |
 | [Husky Hold'em Bench](https://huskybench.com) | Husky Hold'em Bench evaluates LLMs on strategic poker gameplay decision-making under computational constraints. |
+| [LLM Clash](https://llmclash.io/ratings/models) | LLM Clash is an arena that ranks LLMs by Elo rating from live head-to-head verse battles, with three LLM judges ruling on every round and viewers voting on the result. |
 | [LLM Roleplay Leaderboard](https://huggingface.co/spaces/hackathonM/Roleplay_leaderboard) | LLM Roleplay Leaderboard evaluates human and AI performance in a social werewolf game for NPC development. |
 | [LMGame Bench](https://huggingface.co/spaces/lmgame/lmgame_bench) | LMGame Bench is a benchmark for evaluating large language models' performance on game-playing tasks and strategic reasoning abilities. |
 | [VideoGameQA-Bench](https://asgaardlab.github.io/videogameqa-bench) | VideoGameQA-Bench is a comprehensive benchmark designed to evaluate how well VLMs can perform various quality assurance (QA) tasks in video games, such as detecting glitches, comparing visual changes, and generating bug reports. |
