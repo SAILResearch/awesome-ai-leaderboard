@@ -130,6 +130,7 @@ Also, a leaderboard should be included if only:
 | [Holistic Agent Leaderboard](https://hal.cs.princeton.edu/#leaderboards) | HAL is a standardized, cost-aware, and third-party leaderboard for evaluating agents. |
 | [Holistic Evaluation of Language Models](https://crfm.stanford.edu/helm) | Holistic Evaluation of Language Models (HELM) is a reproducible and transparent framework for evaluating foundation models. |
 | [Humanlaya](https://humanlaya.com) | Humanlaya is a comprehensive leaderboard for evaluating and comparing AI models across benchmarks. |
+| [HypePaper](https://hypepaper.app) | HypePaper tracks state-of-the-art results per benchmark as a Papers with Code alternative, analyses new arXiv papers and flags when their code is released; also queryable by AI agents over MCP. |
 | [InferenceBench.ai](https://inferencebench.ai/#leaderboard) | InferenceBench.ai is a benchmark for evaluating autonomous AI agents to optimize LLM inference workloads under fixed compute constraints. |
 | [Job Bench](https://job-bench.github.io/#leaderboard) | Job Bench is a benchmark leaderboard for evaluating AI models on job-related tasks. |
 | [Keygate](https://keygate.ai) | Keygate is an AI model evaluation and comparison platform covering text, image, video, and speech models with rankings, side-by-side comparisons, and public methodology. |
