@@ -707,6 +707,7 @@ Also, a leaderboard should be included if only:
 | [Polish Medical Leaderboard](https://huggingface.co/spaces/speakleash/polish_medical_leaderboard) | Polish Medical Leaderboard evaluates language models on Polish board certification examinations. |
 | [Powered-by-Intel LLM Leaderboard](https://huggingface.co/spaces/Intel/powered_by_intel_llm_leaderboard) | Powered-by-Intel LLM Leaderboard evaluates, scores, and ranks LLMs that have been pre-trained or fine-tuned on Intel Hardware. |
 | [PubMedQA](https://pubmedqa.github.io) | PubMedQA is a benchmark to evaluate biomedical research question answering. |
+| [RadAIBench](https://radaibench.org/) | RadAIBench is an independent, radiologist-run multi-modality radiology AI benchmark evaluating frontier multimodal and open medical models across X-ray, CT, MRI, full clinical reports, and radiology dictation on public, de-identified datasets. |
 
 ### Audio
 
