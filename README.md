@@ -455,6 +455,7 @@ Also, a leaderboard should be included if only:
 | [ProgramBench](https://programbench.com) | ProgramBench is a benchmark to evaluate LLMs on programming tasks. |
 | [PyBench](https://github.com/Mercury7353/PyBench?tab=readme-ov-file#-leaderboard) | PyBench is a benchmark evaluating LLM on real-world coding tasks including chart analysis, text analysis, image/ audio editing, complex math and software/website development. |
 | [RACE](https://huggingface.co/spaces/jszheng/RACE_leaderboard) | RACE is a benchmark to evaluate the ability of LLMs to generate code that is correct and meets the requirements of real-world development scenarios. |
+| [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval#results) | rattle-llm-eval is a benchmark to evaluate LLMs on writing Rattle code with a machine-checked proof, reporting how many answers pass every test and how many are proved. |
 | [RepairBench](https://repairbench.github.io) | RepairBench is a benchmark to evaluate the program repair capabilities of AI models by testing their ability to fix real-world software bugs. |
 | [ResearchCodeBench](https://researchcodebench.github.io/leaderboard/index.html) | ResearchCodeBench is a benchmark for evaluating LLMs on their ability to translate novel machine learning research papers into executable code. |
 | [RepoQA](https://evalplus.github.io/repoqa.html) | RepoQA is a benchmark to evaluate the long-context code understanding ability of LLMs.
