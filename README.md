@@ -130,6 +130,7 @@ Also, a leaderboard should be included if only:
 | [EvoClaw](https://evo-claw.com/#leaderboard) | EvoClaw is a leaderboard for evaluating and ranking AI agents across benchmark tasks. |
 | [Expert Data for AI: Models and benchmarks](https://expertdataforai.com/models-and-benchmarks/) | Expert Data for AI: Models and benchmarks is a sourced record of what AI model releases and benchmarks state in their own documents about the people behind their human data: how many took part, what they were paid, and which company found them, with CSV and JSON downloads. |
 | [FlagEval](https://flageval.baai.ac.cn/#/leaderboard) | FlagEval is a comprehensive platform for evaluating foundation models. |
+| [Formguide](https://formguide.dev) | Formguide plots language, image, embedding and decision models by quality against cost, using scores from sources such as Artificial Analysis, Arena and MTEB, and lists the models that no cheaper one beats, updated every four hours. |
 | [Generative AI Leaderboards](https://accubits.com/generative-ai-models-leaderboard) | Generative AI Leaderboard ranks the top-performing generative AI models based on various metrics. |
 | [Holistic Agent Leaderboard](https://hal.cs.princeton.edu/#leaderboards) | HAL is a standardized, cost-aware, and third-party leaderboard for evaluating agents. |
 | [Holistic Evaluation of Language Models](https://crfm.stanford.edu/helm) | Holistic Evaluation of Language Models (HELM) is a reproducible and transparent framework for evaluating foundation models. |
