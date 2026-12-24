@@ -152,6 +152,7 @@ Also, a leaderboard should be included if only:
 | [SEAL Showdown](https://scale.com/showdown) | SEAL Showdown ranks AI models based on how they perform in real-world use. Votes are blind, optional, and organic, so rankings reflect authentic preferences. |
 | [SkillsBench](https://www.skillsbench.ai/leaderboard) | SkillsBench is a leaderboard for evaluating and comparing the skills and capabilities of AI models. |
 | [SuperCLUE](https://www.superclueai.com) | SuperCLUE is a series of benchmarks for evaluating Chinese foundation models. |
+| [SuperIndex](https://superindex.app) | SuperIndex combines public benchmarks into one score per AI model, shows how much evidence stands behind each score, and lists API prices and context windows with a source link for every figure. |
 | [The Aggregate](https://theaggregate.ai) | The Aggregate combines public benchmark leaderboards into one daily LLM ranking using a robust IRT model on an Elo scale with standard errors, and links every score to its source. |
 | [Vals AI](https://www.vals.ai) | Val AI builds custom, industry-specific benchmarks using private datasets to provide unbiased third-party evaluations of LLM performance. |
 | [Vellum LLM Leaderboard](https://www.vellum.ai/llm-leaderboard) | Vellum LLM Leaderboard shows a comparison of capabilities, price and context window for leading commercial and open-source LLMs. |
