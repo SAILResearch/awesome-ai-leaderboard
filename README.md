@@ -118,6 +118,7 @@ Also, a leaderboard should be included if only:
 
 | Name | Description |
 | ---- | ----------- |
+| [AgentLeaderboards](https://agentleaderboards.com) | AgentLeaderboards ranks 300+ models on each task board using public benchmark results next to live prices, with a free JSON API, a best-model-under-a-budget endpoint, and an MCP server. |
 | [AGI Meridian](https://auerin.com/) | What AI can do in coding, hacking, science, jobs and the US-China race. |
 | [AI Benchmarking Hub](https://epoch.ai/benchmarks) | AI Benchmarking Hub tracks and compares AI model performance in reasoning, coding, and knowledge tasks. |
 | [AI Science Tracker Models](https://aisciencetracker.org/models.html) | AI Science Tracker Models is a tracker of AI model releases, maintained alongside an open catalog of AI-enabled scientific discoveries. |
