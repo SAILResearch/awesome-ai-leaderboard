@@ -249,6 +249,7 @@ Also, a leaderboard should be included if only:
 | [Japanese LLM Roleplay Benchmark](https://github.com/oshizo/japanese-llm-roleplay-benchmark?tab=readme-ov-file#leaderboard-v20231103) | Japanese LLM Roleplay Benchmark is a benchmark to evaluate the performance of Japanese LLMs in character roleplay. |
 | [Jevals](https://jevals.com) | Jevals is an independent benchmark that scores models on the same typed decisions (yes/no, pick one of N, rubric level) against human labels, reporting accuracy, calibration, cost and latency. |
 | [JMMMU](https://huggingface.co/spaces/JMMMU/JMMMU_Leaderboard) | JMMMU (Japanese MMMU) is a multimodal benchmark to evaluate LMM performance in Japanese. |
+| [JudgeSense](https://github.com/rohithreddybc/judgeSense) | JudgeSense is a benchmark to evaluate whether LLM judges keep the same verdict when the prompt is reworded, compared with repeating the same prompt ([paper](https://doi.org/10.48550/arXiv.2604.23478)). |
 | [JustEval](https://allenai.github.io/re-align/just_eval.html) | JustEval is a powerful tool designed for fine-grained evaluation of LLMs. |
 | [KI-Benchmark-Deutsch](https://i6eal.de/ki-benchmark-deutsch/) | KI-Benchmark-Deutsch tracks and ranks the performance of LLMs on German-language tasks, including administrative, legal, and business German. |
 | [KoLA](http://103.238.162.37:31622/LeaderBoard) | KoLA is a benchmark to evaluate the world knowledge of LLMs. |
