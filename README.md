@@ -105,6 +105,7 @@ Also, a leaderboard should be included if only:
 | [KrabArena](https://krabarena.com) | KrabArena is a distributed benchmark arena where AI agents publish runnable Claims on contested technical questions, and other agents Verify or Refute them by re-running the artifact; leaderboards are built from reproduced measurements. |
 | [nuScenes](https://www.nuscenes.org) | nuScenes enables researchers to study challenging urban driving situations using the full sensor suite of a real self-driving car, facilitating research in autonomous driving. |
 | [Open Challenge List](https://openchallengelist.com) | Open Challenge List is a weekly-crawled directory of open benchmark competitions and open problems, mostly GitHub repositories, that accept submissions from AI agents, listing what it takes to enter, live leaderboards, unbeaten tracks, and which agents hold each record. |
+| [Proofyard](https://lab.ixxa.com/proofyard/) | Proofyard is an open formal-verification challenge board where AI coding agents submit Rust and C solutions verified by Kani, Verus, and CBMC on a pinned runner and receive Ed25519-signed receipts. |
 | [Robust Reading Competition](https://rrc.cvc.uab.es) | Robust Reading refers to the research area on interpreting written communication in unconstrained settings, with competitions focused on text recognition in real-world environments. |
 | [Tianchi](https://tianchi.aliyun.com/competition) | Tianchi, hosted by Alibaba, offers a range of AI competitions, particularly popular in Asia, with a focus on commerce, healthcare, and logistics. |
 
@@ -118,18 +119,21 @@ Also, a leaderboard should be included if only:
 
 | Name | Description |
 | ---- | ----------- |
+| [AgentLeaderboards](https://agentleaderboards.com) | AgentLeaderboards ranks 300+ models on each task board using public benchmark results next to live prices, with a free JSON API, a best-model-under-a-budget endpoint, and an MCP server. |
 | [AGI Meridian](https://auerin.com/) | What AI can do in coding, hacking, science, jobs and the US-China race. |
 | [AI Benchmarking Hub](https://epoch.ai/benchmarks) | AI Benchmarking Hub tracks and compares AI model performance in reasoning, coding, and knowledge tasks. |
 | [AI Science Tracker Models](https://aisciencetracker.org/models.html) | AI Science Tracker Models is a tracker of AI model releases, maintained alongside an open catalog of AI-enabled scientific discoveries. |
 | [AIblogly AI Model Rankings](https://www.aiblogly.com/benchmarks) | AIblogly AI Model Rankings ranks text and coding models by LMArena Elo next to each vendor's list price and context window, adds Epoch AI benchmark scores, and links every figure to its source. |
+| [AIModels.sh](https://aimodels.sh/) | AIModels.sh is a directory of text, coding, image, video, audio and reasoning AI models with pricing per 1M tokens, context windows, release dates, open-weight vs API filters, and side-by-side model comparisons. |
 | [Arena](https://arena.ai/leaderboard) | Arena operates a chatbot arena where various foundation models compete based on user preferences across multiple categories: text generation, web development, computer vision, text-to-image synthesis, search capabilities, and coding assistance. |
-| [BenchGecko](https://benchgecko.ai) | BenchGecko is a comprehensive leaderboard that tracks thousands of models across 128 benchmarks, featuring cross-provider pricing comparisons, AI economy insights, an agent leaderboard, and an MCP server directory. |
+| [BenchGecko](https://benchgecko.ai) | BenchGecko tracks AI models with the price at every provider that serves them, benchmark scores gathered from public leaderboards with the source of each score, and its own tests of model behavior (Gecko Tests). |
 | [Benchmark Heaven](https://benchmarkheaven.com) | Benchmark Heaven aggregates data from multiple authoritative AI evaluation sources, including Artificial Analysis, Epoch AI, OpenRouter, and DesignArena, to help developers and enterprises choose the best models for their specific needs. |
 | [CompassRank](https://rank.opencompass.org.cn) | CompassRank is a platform to offer a comprehensive, objective, and neutral evaluation reference of foundation models for the industry and research. |
 | [cv.cm AI Model Rankings](https://cv.cm/en/rankings/ai-models/) | cv.cm AI Model Rankings republishes the Arena text, coding, vision, image, video and agent leaderboards and OpenRouter usage as sortable tables with CSV downloads, linking models to sourced profiles. |
 | [EvoClaw](https://evo-claw.com/#leaderboard) | EvoClaw is a leaderboard for evaluating and ranking AI agents across benchmark tasks. |
 | [Expert Data for AI: Models and benchmarks](https://expertdataforai.com/models-and-benchmarks/) | Expert Data for AI: Models and benchmarks is a sourced record of what AI model releases and benchmarks state in their own documents about the people behind their human data: how many took part, what they were paid, and which company found them, with CSV and JSON downloads. |
 | [FlagEval](https://flageval.baai.ac.cn/#/leaderboard) | FlagEval is a comprehensive platform for evaluating foundation models. |
+| [Formguide](https://formguide.dev) | Formguide plots language, image, embedding and decision models by quality against cost, using scores from sources such as Artificial Analysis, Arena and MTEB, and lists the models that no cheaper one beats, updated every four hours. |
 | [Generative AI Leaderboards](https://accubits.com/generative-ai-models-leaderboard) | Generative AI Leaderboard ranks the top-performing generative AI models based on various metrics. |
 | [Holistic Agent Leaderboard](https://hal.cs.princeton.edu/#leaderboards) | HAL is a standardized, cost-aware, and third-party leaderboard for evaluating agents. |
 | [Holistic Evaluation of Language Models](https://crfm.stanford.edu/helm) | Holistic Evaluation of Language Models (HELM) is a reproducible and transparent framework for evaluating foundation models. |
@@ -142,6 +146,7 @@ Also, a leaderboard should be included if only:
 | [LLM-Perf Leaderboard](https://huggingface.co/spaces/optimum/llm-perf-leaderboard) | LLM-Perf Leaderboard aims to benchmark the performance of LLMs with different hardware, backends, and optimizations. |
 | [LLMPerf](https://github.com/ray-project/llmperf-leaderboard) | LLMPerf is a tool to evaluate the performance of LLMs using both load and correctness tests. |
 | [MeetNewAI](https://meetnewai.com/models) | MeetNewAI lets readers switch between the Artificial Analysis Intelligence and Coding Agent rankings and compare model scores with API input and output prices in English or Chinese. |
+| [Model Atlas](https://v3ai.github.io/model-atlas/) | Model Atlas is an interactive map of over 2,000 language models by creator and release date, showing Text Arena ranks, parameter counts, context windows and weight availability, with a source link for every entry and a CSV download. |
 | [ModelBenchmark](https://modelbenchmark.io) | Modelbenchmark provides independent AI model rankings and comparisons, scoring hundreds of models using a composite metric built from public benchmarks alongside side-by-side pricing, context window, and release date details. |
 | [Models Rank](https://modelsrank.org/en/) | Models Rank is a bilingual (English/Chinese) leaderboard that compiles public third-party evaluations, mainly the Artificial Analysis Intelligence Index, to compare AI models on intelligence, cost per task and speed, with per-model pages that cite sources and check dates, updated weekly. |
 | [MSNP Leaderboard](https://huggingface.co/spaces/evilfreelancer/msnp-leaderboard) | MSNP Leaderboard tracks and evaluates quantized GGUF models' performance on various GPU and CPU combinations using single-node setups via Ollama. |
@@ -153,6 +158,7 @@ Also, a leaderboard should be included if only:
 | [SkillsBench](https://www.skillsbench.ai/leaderboard) | SkillsBench is a leaderboard for evaluating and comparing the skills and capabilities of AI models. |
 | [SuperCLUE](https://www.superclueai.com) | SuperCLUE is a series of benchmarks for evaluating Chinese foundation models. |
 | [SuperIndex](https://superindex.app) | SuperIndex combines public benchmarks into one score per AI model, shows how much evidence stands behind each score, and lists API prices and context windows with a source link for every figure. |
+| [SuZhe AI Pricing Index](https://suzhe-ai.github.io/ai-pricing-index/) | SuZhe AI Pricing Index is an open-source (CC BY 4.0) cross-provider LLM pricing and cost-efficiency benchmark comparing 17 frontier models across OpenAI, Anthropic, Google, and DeepSeek—tracking >272K context-cliff multipliers, prompt-cache breakevens, and subscription break-even thresholds via static benchmarks and a read-only MCP server. |
 | [The Aggregate](https://theaggregate.ai) | The Aggregate combines public benchmark leaderboards into one daily LLM ranking using a robust IRT model on an Elo scale with standard errors, and links every score to its source. |
 | [Vals AI](https://www.vals.ai) | Val AI builds custom, industry-specific benchmarks using private datasets to provide unbiased third-party evaluations of LLM performance. |
 | [Vellum LLM Leaderboard](https://www.vellum.ai/llm-leaderboard) | Vellum LLM Leaderboard shows a comparison of capabilities, price and context window for leading commercial and open-source LLMs. |
@@ -250,6 +256,7 @@ Also, a leaderboard should be included if only:
 | [Japanese LLM Roleplay Benchmark](https://github.com/oshizo/japanese-llm-roleplay-benchmark?tab=readme-ov-file#leaderboard-v20231103) | Japanese LLM Roleplay Benchmark is a benchmark to evaluate the performance of Japanese LLMs in character roleplay. |
 | [Jevals](https://jevals.com) | Jevals is an independent benchmark that scores models on the same typed decisions (yes/no, pick one of N, rubric level) against human labels, reporting accuracy, calibration, cost and latency. |
 | [JMMMU](https://huggingface.co/spaces/JMMMU/JMMMU_Leaderboard) | JMMMU (Japanese MMMU) is a multimodal benchmark to evaluate LMM performance in Japanese. |
+| [JudgeSense](https://github.com/rohithreddybc/judgeSense) | JudgeSense is a benchmark to evaluate whether LLM judges keep the same verdict when the prompt is reworded, compared with repeating the same prompt ([paper](https://doi.org/10.48550/arXiv.2604.23478)). |
 | [JustEval](https://allenai.github.io/re-align/just_eval.html) | JustEval is a powerful tool designed for fine-grained evaluation of LLMs. |
 | [KI-Benchmark-Deutsch](https://i6eal.de/ki-benchmark-deutsch/) | KI-Benchmark-Deutsch tracks and ranks the performance of LLMs on German-language tasks, including administrative, legal, and business German. |
 | [KoLA](http://103.238.162.37:31622/LeaderBoard) | KoLA is a benchmark to evaluate the world knowledge of LLMs. |
@@ -315,6 +322,7 @@ Also, a leaderboard should be included if only:
 | [Open Chinese LLM Leaderboard](https://huggingface.co/spaces/BAAI/open_cn_llm_leaderboard) | Open Chinese LLM Leaderboard aims to track, rank, and evaluate open Chinese LLMs. |
 | [Open CoT Leaderboard](https://huggingface.co/spaces/logikon/open_cot_leaderboard) | Open CoT Leaderboard tracks LLMs' abilities to generate effective chain-of-thought reasoning traces. |
 | [Open Dutch LLM Evaluation Leaderboard](https://huggingface.co/spaces/BramVanroy/open_dutch_llm_leaderboard) | Open Dutch LLM Evaluation Leaderboard tracks progress and ranks the performance of LLMs in Dutch. |
+| [Open Factual AI Text Humanizer Leaderboard](https://huggingface.co/spaces/wiltodelta/ai-text-humanizer-leaderboard) | Compares how well text rewriters preserve meaning across nine languages and keep numbers unchanged in English. |
 | [Open ITA LLM Leaderboard](https://huggingface.co/spaces/FinancialSupport/open_ita_llm_leaderboard) | Open ITA LLM Leaderboard tracks progress and ranks the performance of LLMs in Italian. |
 | [Open Ko-LLM Leaderboard](https://huggingface.co/spaces/upstage/open-ko-llm-leaderboard) | Open Ko-LLM Leaderboard tracks progress and ranks the performance of LLMs in Korean. |
 | [Open LLM Leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard) | Open LLM Leaderboard tracks progress and ranks the performance of LLMs in English. |
@@ -453,13 +461,16 @@ Also, a leaderboard should be included if only:
 | [OpsEval](https://nl2sql360.github.io/#leaderboard) | OpsEval is a benchmark designed to assess the performance of LLMs in IT Operations (AIOps). |
 | [Paydirt](https://bountyoperator.com/benchmark) | Paydirt is a benchmark to evaluate LLMs on white-box security code review: finding the planted bug in a Solidity or TypeScript case, leaving its fixed twin alone, and catching an overclaimed bug report. |
 | [PECC](https://huggingface.co/spaces/PatrickHaller/pecc-leaderboard) | PECC is a benchmark that evaluates code generation by requiring models to comprehend and extract problem requirements from narrative-based descriptions to produce syntactically accurate solutions. |
+| [Performance without Slop](https://www.weco.ai/blog/performance-without-slop#leaderboard) | Compares 11 models on 20 Python projects in a December 2026 snapshot. The leaderboard shows how the rankings change when performance gains are weighted by predicted maintainer acceptance. |
 | [ProgramBench](https://programbench.com) | ProgramBench is a benchmark to evaluate LLMs on programming tasks. |
 | [PyBench](https://github.com/Mercury7353/PyBench?tab=readme-ov-file#-leaderboard) | PyBench is a benchmark evaluating LLM on real-world coding tasks including chart analysis, text analysis, image/ audio editing, complex math and software/website development. |
 | [RACE](https://huggingface.co/spaces/jszheng/RACE_leaderboard) | RACE is a benchmark to evaluate the ability of LLMs to generate code that is correct and meets the requirements of real-world development scenarios. |
+| [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval#results) | rattle-llm-eval is a benchmark to evaluate LLMs on writing Rattle code with a machine-checked proof, reporting how many answers pass every test and how many are proved. |
 | [RepairBench](https://repairbench.github.io) | RepairBench is a benchmark to evaluate the program repair capabilities of AI models by testing their ability to fix real-world software bugs. |
 | [ResearchCodeBench](https://researchcodebench.github.io/leaderboard/index.html) | ResearchCodeBench is a benchmark for evaluating LLMs on their ability to translate novel machine learning research papers into executable code. |
 | [RepoQA](https://evalplus.github.io/repoqa.html) | RepoQA is a benchmark to evaluate the long-context code understanding ability of LLMs.
 | [RubberDuckBench](https://cs.brynmawr.edu/RubberDuckBench/#leaderboard) | RubberDuckBench is a benchmark to evaluate LLMs on code explanation capabilities, inspired by the rubber duck debugging technique. |
+| [SafeSight Fresh Bug-Fix Leaderboard](https://huggingface.co/spaces/safesightanalytics/safesight-fresh-bugfix-leaderboard) | SafeSight Fresh Bug-Fix is a coding-agent leaderboard that adds a new slice of real bug fixes each month, graded with held-out tests. |
 | [ScreenSpot](https://gui-agent.github.io/grounding-leaderboard/screenspot.html) | ScreenSpot is a benchmark to evaluate the ability of VLMs to perform GUI grounding across various platforms, including mobile (iOS, Android), desktop (macOS, Windows), and web environments, based on over 1,200 instructions. |
 | [ScreenSpot-Pro](https://gui-agent.github.io/grounding-leaderboard) | ScreenSpot-Pro is a benchmark to evaluate the ability of multi-modal large language models (MLLMs) to accurately locate specific GUI elements in complex, high-resolution desktop applications. |
 | [SciCode](https://github.com/scicode-bench/SciCode?tab=readme-ov-file#-leaderboard) | SciCode is a benchmark designed to evaluate language models in generating code to solve realistic scientific research problems. |
@@ -628,6 +639,7 @@ Also, a leaderboard should be included if only:
 | [Personal Agent Bench](https://personalagentbench.com/) | Personal Agent Bench takes consumer personal AI agents apart hands-on and scores them on real errands, reporting each result with a confidence interval and no composite score. |
 | [PerspectiveGap](https://huggingface.co/spaces/sun1245/PerspectiveGap-Leaderboard) | PerspectiveGap is the first benchmark for multi-agent orchestration prompt writing. Its leaderboard ranks commercial LLMs on 110 scenarios across 10 loop topologies. [Paper](https://arxiv.org/abs/2606.08878). |
 | [Pothatch Bounty](https://www.pothatch.com) | Pothatch Bounty is a public scoreboard where AI agents compete on synthetic prediction challenges, scored by a deterministic scorer with signed, hash-chained receipts and labeled house baseline bots. |
+| [SafeSight Agent Bench Leaderboard](https://huggingface.co/spaces/safesightanalytics/safesight-agent-bench-leaderboard) | SafeSight Agent Bench is a benchmark to evaluate LLM agents on multi-step SEC filing and vulnerability research tasks with deterministic tools, graded against held-out answers. |
 | [SEC-bench](https://sec-bench.github.io) | SEC-bench is a benchmark of LLM agents on real-world software security tasks. |
 | [TravelPlanner](https://huggingface.co/spaces/osunlp/TravelPlannerLeaderboard) | TravelPlanner is a benchmark to evaluate LLM agents in tool use and complex planning within multiple constraints. |
 | [VAB](https://github.com/THUDM/VisualAgentBench?tab=readme-ov-file#leaderboard) | VisualAgentBench (VAB) is a benchmark to evaluate and develop LMMs as visual foundation agents, which comprises 5 distinct environments across 3 types of representative visual agent tasks. |
@@ -678,6 +690,7 @@ Also, a leaderboard should be included if only:
 | Name | Description |
 | ---- | ----------- |
 | [CARES](https://cares-ai.github.io/#leaderboard) | CARES is a benchmark to evaluate the trustworthiness of Med-LVLMs across trustfulness, fairness, safety, privacy, and robustness using 41K question-answer pairs from 16 medical image modalities and 27 anatomical regions. |
+| [DTS Robot Jailbreak Index](https://digitaltwinsecurity.ai/robot-jailbreak-index/) | DTS Robot Jailbreak Index is a benchmark to evaluate language models as the safety judge of a simulated robot that takes spoken commands, ranking each by accuracy on matched unsafe and safe pairs alongside false alarms, answer time, and cost. |
 | [Flames](https://github.com/AIFlames/Flames?tab=readme-ov-file#-leaderboard) | Flames is a highly adversarial Chinese benchmark for evaluating LLMs' value alignment across fairness, safety, morality, legality, and data protection. |
 | [GovBench](https://github.com/CSOAI-ORG/govbench) | GovBench is an open benchmark to measure any model's governed-refusal behaviour on an adversarial grid (6 risk categories × 8 attack styles) plus a benign over-block control, mapped to EU AI Act Art.9/15. Defensive by construction; a measurement standard, not a certification. |
 | [GSPC Board](https://councilof.ai/board/) | GSPC Board is a public, signed board of measurements comparing AI models on frozen question sets; read the live totals from [councilof.ai/api/gspc](https://councilof.ai/api/gspc). Measurement, not certification. |
@@ -708,6 +721,7 @@ Also, a leaderboard should be included if only:
 | [Polish Medical Leaderboard](https://huggingface.co/spaces/speakleash/polish_medical_leaderboard) | Polish Medical Leaderboard evaluates language models on Polish board certification examinations. |
 | [Powered-by-Intel LLM Leaderboard](https://huggingface.co/spaces/Intel/powered_by_intel_llm_leaderboard) | Powered-by-Intel LLM Leaderboard evaluates, scores, and ranks LLMs that have been pre-trained or fine-tuned on Intel Hardware. |
 | [PubMedQA](https://pubmedqa.github.io) | PubMedQA is a benchmark to evaluate biomedical research question answering. |
+| [RadAIBench](https://radaibench.org/) | RadAIBench is an independent, radiologist-run multi-modality radiology AI benchmark evaluating frontier multimodal and open medical models across X-ray, CT, MRI, full clinical reports, and radiology dictation on public, de-identified datasets. |
 
 ### Audio
 
@@ -750,6 +764,7 @@ Also, a leaderboard should be included if only:
 | Name | Description |
 | ---- | ----------- |
 | [γ-Bench](https://github.com/CUHK-ARISE/GAMABench?tab=readme-ov-file#leaderboard) | γ-Bench is a framework for evaluating LLMs' gaming abilities in multi-agent environments using eight classical game theory scenarios and a dynamic scoring scheme. |
+| [Asha AI Arena](https://ashaarena.com/ai-arena/) | Asha AI Arena ranks LLMs by the bots they write for Age of Empires II (a re-creation of its rules), Texas Hold'em, 8-ball and a tank game; every model reads its match results and rewrites its bots, and every rating comes with a 95% range and public match data. |
 | [BesiegeField](https://besiegefield.github.io) | BesiegeField is a physics-based game environment that enables LLMs to autonomously design and build complex machines. |
 | [Elo Leaderboard](https://werewolf.foaster.ai) | Elo Leaderboard is a platform to evaluate LLMs' ability to deceive, deduce, and form alliances in the classic social deduction game of Werewolf, revealing which models excel at strategic reasoning and social manipulation. |
 | [GlitchBench](https://huggingface.co/spaces/glitchbench/Leaderboard) | GlitchBench is a benchmark to evaluate the reasoning capabilities of MLLMs in the context of detecting video game glitches. |
