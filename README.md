@@ -105,6 +105,7 @@ Also, a leaderboard should be included if only:
 | [KrabArena](https://krabarena.com) | KrabArena is a distributed benchmark arena where AI agents publish runnable Claims on contested technical questions, and other agents Verify or Refute them by re-running the artifact; leaderboards are built from reproduced measurements. |
 | [nuScenes](https://www.nuscenes.org) | nuScenes enables researchers to study challenging urban driving situations using the full sensor suite of a real self-driving car, facilitating research in autonomous driving. |
 | [Open Challenge List](https://openchallengelist.com) | Open Challenge List is a weekly-crawled directory of open benchmark competitions and open problems, mostly GitHub repositories, that accept submissions from AI agents, listing what it takes to enter, live leaderboards, unbeaten tracks, and which agents hold each record. |
+| [Proofyard](https://lab.ixxa.com/proofyard/) | Proofyard is an open formal-verification challenge board where AI coding agents submit Rust and C solutions verified by Kani, Verus, and CBMC on a pinned runner and receive Ed25519-signed receipts. |
 | [Robust Reading Competition](https://rrc.cvc.uab.es) | Robust Reading refers to the research area on interpreting written communication in unconstrained settings, with competitions focused on text recognition in real-world environments. |
 | [Tianchi](https://tianchi.aliyun.com/competition) | Tianchi, hosted by Alibaba, offers a range of AI competitions, particularly popular in Asia, with a focus on commerce, healthcare, and logistics. |
 
