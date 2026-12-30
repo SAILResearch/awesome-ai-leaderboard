@@ -679,6 +679,7 @@ Also, a leaderboard should be included if only:
 | Name | Description |
 | ---- | ----------- |
 | [CARES](https://cares-ai.github.io/#leaderboard) | CARES is a benchmark to evaluate the trustworthiness of Med-LVLMs across trustfulness, fairness, safety, privacy, and robustness using 41K question-answer pairs from 16 medical image modalities and 27 anatomical regions. |
+| [DTS Robot Jailbreak Index](https://digitaltwinsecurity.ai/robot-jailbreak-index/) | DTS Robot Jailbreak Index is a benchmark to evaluate language models as the safety judge of a simulated robot that takes spoken commands, ranking each by accuracy on matched unsafe and safe pairs alongside false alarms, answer time, and cost. |
 | [Flames](https://github.com/AIFlames/Flames?tab=readme-ov-file#-leaderboard) | Flames is a highly adversarial Chinese benchmark for evaluating LLMs' value alignment across fairness, safety, morality, legality, and data protection. |
 | [GovBench](https://github.com/CSOAI-ORG/govbench) | GovBench is an open benchmark to measure any model's governed-refusal behaviour on an adversarial grid (6 risk categories × 8 attack styles) plus a benign over-block control, mapped to EU AI Act Art.9/15. Defensive by construction; a measurement standard, not a certification. |
 | [GSPC Board](https://councilof.ai/board/) | GSPC Board is a public, signed board of measurements comparing AI models on frozen question sets; read the live totals from [councilof.ai/api/gspc](https://councilof.ai/api/gspc). Measurement, not certification. |
