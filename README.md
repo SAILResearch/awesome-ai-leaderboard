@@ -135,6 +135,7 @@ Also, a leaderboard should be included if only:
 | [FlagEval](https://flageval.baai.ac.cn/#/leaderboard) | FlagEval is a comprehensive platform for evaluating foundation models. |
 | [Formguide](https://formguide.dev) | Formguide plots language, image, embedding and decision models by quality against cost, using scores from sources such as Artificial Analysis, Arena and MTEB, and lists the models that no cheaper one beats, updated every four hours. |
 | [Generative AI Leaderboards](https://accubits.com/generative-ai-models-leaderboard) | Generative AI Leaderboard ranks the top-performing generative AI models based on various metrics. |
+| [Highworth AI](https://highworth.ai) | Community worth-it scores for AI models, aggregated from verbatim public user reviews with per-channel priors and Bayesian shrinkage. |
 | [Holistic Agent Leaderboard](https://hal.cs.princeton.edu/#leaderboards) | HAL is a standardized, cost-aware, and third-party leaderboard for evaluating agents. |
 | [Holistic Evaluation of Language Models](https://crfm.stanford.edu/helm) | Holistic Evaluation of Language Models (HELM) is a reproducible and transparent framework for evaluating foundation models. |
 | [Humanlaya](https://humanlaya.com) | Humanlaya is a comprehensive leaderboard for evaluating and comparing AI models across benchmarks. |
