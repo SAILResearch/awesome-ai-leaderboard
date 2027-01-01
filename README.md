@@ -163,6 +163,7 @@ Also, a leaderboard should be included if only:
 | [The Aggregate](https://theaggregate.ai) | The Aggregate combines public benchmark leaderboards into one daily LLM ranking using a robust IRT model on an Elo scale with standard errors, and links every score to its source. |
 | [Vals AI](https://www.vals.ai) | Val AI builds custom, industry-specific benchmarks using private datasets to provide unbiased third-party evaluations of LLM performance. |
 | [Vellum LLM Leaderboard](https://www.vellum.ai/llm-leaderboard) | Vellum LLM Leaderboard shows a comparison of capabilities, price and context window for leading commercial and open-source LLMs. |
+| [WhichAI](https://whichai.one/rankings) | WhichAI compares AI models by benchmark score, price per provider and speed, and tracks outages and shutdown dates, naming the source on each page. |
 | [XBench](https://xbench.org) | XBench is a platform for evaluating and comparing AI models across diverse benchmarks and tasks. |
 | [Yupp Leaderboard](https://yupp.ai/leaderboard) | Yupp is a platform that enables users to compare outputs from multiple AI models side by side, select their preferred response, and provide feedback. |
 | [大模型修仙榜](https://top.ajw.cn) | 大模型修仙榜 (Large Model Cultivation Leaderboard) continuously tracks global model performance by combining authoritative evaluations such as Chatbot Arena, Artificial Analysis, SWE-bench, and Terminal-Bench across capability, coding, agent tasks, open-source deployment, stability, and cost-effectiveness. |
